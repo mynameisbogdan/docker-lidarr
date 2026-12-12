@@ -14,7 +14,7 @@ FluentMigrator.Runner.Postgres                               8.0.1             d
 FluentMigrator.Runner.SQLite                                 8.0.1             dotnet  (+5 duplicates)  
 FluentValidation                                             9.5.4             dotnet  (+5 duplicates)  
 IPAddressRange                                               6.3.0             dotnet  (+7 duplicates)  
-Ical.Net                                                     4.3.1             dotnet  (+2 duplicates)  
+Ical.Net                                                     5.2.4             dotnet  (+2 duplicates)  
 ImpromptuInterface                                           8.1.0             dotnet  (+3 duplicates)  
 Lidarr                                                       1.0.0             dotnet                   
 Lidarr.Api.V1                                                1.0.0             dotnet                   
@@ -64,7 +64,7 @@ NLog.Extensions.Logging                                      5.5.0             d
 NLog.Layouts.ClefJsonLayout                                  1.0.5             dotnet  (+7 duplicates)  
 NLog.Targets.Syslog                                          7.0.0             dotnet  (+5 duplicates)  
 Newtonsoft.Json                                              13.0.4            dotnet  (+7 duplicates)  
-NodaTime                                                     3.2.0             dotnet  (+2 duplicates)  
+NodaTime                                                     3.2.2             dotnet  (+2 duplicates)  
 Npgsql                                                       10.0.4            dotnet  (+5 duplicates)  
 Openur.ChromaprintStatic                                     1.6.2.26          dotnet  (+5 duplicates)  
 Openur.Mono.Unix                                             7.1.0.256         dotnet                   
